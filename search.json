@@ -1,0 +1,65 @@
+[
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Preston Dillard",
+    "section": "",
+    "text": "Santa Ana, California | LinkedIn"
+  },
+  {
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Preston Dillard",
+    "section": "Education",
+    "text": "Education\nB.S. in Software Engineering, Brigham Young University-Idaho\nExpected April 2028\n\nMinor: Business Management\nCertificate completed: Computer Programming (December 2025)\nCertificates in progress: Software Management Cluster, Software Quality Assurance"
+  },
+  {
+    "objectID": "resume.html#skills",
+    "href": "resume.html#skills",
+    "title": "Preston Dillard",
+    "section": "Skills",
+    "text": "Skills\n\nLanguages: Python, JavaScript, Dart\nFrameworks and platforms: Flutter, Supabase, Firebase\nData: Polars, scikit-learn, Quarto\nTools: Git"
+  },
+  {
+    "objectID": "resume.html#experience",
+    "href": "resume.html#experience",
+    "title": "Preston Dillard",
+    "section": "Experience",
+    "text": "Experience\nTeaching Assistant, Brigham Young University-Idaho\nApril 2026 to present\n\nSupport about 30 students in Spreadsheet Analysis and Intro to Programming\nGrade projects and write feedback that explains each deduction"
+  },
+  {
+    "objectID": "resume.html#projects",
+    "href": "resume.html#projects",
+    "title": "Preston Dillard",
+    "section": "Projects",
+    "text": "Projects\nRecipe Management App | Flutter, Dart, Supabase, Firebase\n\nBuilt and deployed an app with user accounts, a smart shopping list, pantry management, and a meal planner calendar\n\nWord Search Book Generator | Python\n\nWrote a Python package and command-line tool that generates print-ready puzzle books, answer keys, and covers\nPublished four books made with it on Amazon\n\nMore detail is on the projects page."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Preston Dillard",
+    "section": "",
+    "text": "I build apps and tools in Python, Dart, and JavaScript. I’m studying software engineering at BYU-Idaho, and I’m a teaching assistant for Intro to Programming and Spreadsheet Analysis.\nI’m looking for a software engineering internship near Orange County, California.\n\nResume\nProjects\nLinkedIn\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Python\nA package and command-line tool that generates print-ready word search books for Amazon KDP. It produces the interior PDF, the answer key, and the cover. Each book has about 95 puzzles in a 100-page interior.\nI used it to publish four books on Amazon: Camping, Ocean Animals, Dinosaurs, and Space."
+  },
+  {
+    "objectID": "projects.html#word-search-book-generator",
+    "href": "projects.html#word-search-book-generator",
+    "title": "Projects",
+    "section": "",
+    "text": "Python\nA package and command-line tool that generates print-ready word search books for Amazon KDP. It produces the interior PDF, the answer key, and the cover. Each book has about 95 puzzles in a 100-page interior.\nI used it to publish four books on Amazon: Camping, Ocean Animals, Dinosaurs, and Space."
+  },
+  {
+    "objectID": "projects.html#recipe-management-app",
+    "href": "projects.html#recipe-management-app",
+    "title": "Projects",
+    "section": "Recipe Management App",
+    "text": "Recipe Management App\nFlutter, Dart, Supabase, Firebase\nA recipe app with user accounts, a smart shopping list, pantry management, and a meal planner calendar. It is deployed and live."
+  }
+]
