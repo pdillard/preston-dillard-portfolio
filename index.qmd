@@ -1,10 +1,13 @@
 ---
-title: "about me"
-subtitle: "my data science portfolio"
-# use quarto markdown to 
+title: "Preston Dillard"
+subtitle: "Software engineering student at BYU-Idaho"
+toc: false
 ---
 
-# Title 1 Header
-## Title 2 Header
+I build apps and tools in Python, Dart, and JavaScript. I'm studying software engineering at BYU-Idaho, and I'm a teaching assistant for Intro to Programming and Spreadsheet Analysis.
 
-[MarkDown Basics](https://quarto.org/docs/authoring/markdown-basics.html#links-images)
+I'm looking for a software engineering internship near Orange County, California.
+
+- [Resume](resume.qmd)
+- [Projects](projects.qmd)
+- [LinkedIn](https://www.linkedin.com/in/preston-dillard-80560b23a)
