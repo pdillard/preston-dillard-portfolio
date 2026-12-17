@@ -1,0 +1,17 @@
+---
+title: "Projects"
+---
+
+## Word Search Book Generator
+
+**Python**
+
+A package and command-line tool that generates print-ready word search books for Amazon KDP. It produces the interior PDF, the answer key, and the cover. Each book has about 95 puzzles in a 100-page interior.
+
+I used it to publish four books on Amazon: Camping, Ocean Animals, Dinosaurs, and Space.
+
+## Recipe Management App
+
+**Flutter, Dart, Supabase, Firebase**
+
+A recipe app with user accounts, a smart shopping list, pantry management, and a meal planner calendar. It is deployed and live.
