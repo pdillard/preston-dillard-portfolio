@@ -1,89 +1,43 @@
 ---
-layout: cv
-title: Isaac Newtons's CV
+title: "Preston Dillard"
+subtitle: "Software Engineering Student"
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
 
-<div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-</div>
-
-
-## Currently
-
-Standing on the shoulders of giants
-
-### Specialized in
-
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
+Santa Ana, California | [LinkedIn](https://www.linkedin.com/in/preston-dillard-80560b23a)
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+**B.S. in Software Engineering**, Brigham Young University-Idaho\
+Expected April 2028
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+- Minor: Business Management
+- Certificate completed: Computer Programming (December 2025)
+- Certificates in progress: Software Management Cluster, Software Quality Assurance
 
-- Sizar
+## Skills
 
-`1667 - death`
-__Trinity College, Cambridge__
+- **Languages:** Python, JavaScript, Dart
+- **Frameworks and platforms:** Flutter, Supabase, Firebase
+- **Data:** Polars, scikit-learn, Quarto
+- **Tools:** Git
 
-- Fellow
+## Experience
 
+**Teaching Assistant**, Brigham Young University-Idaho\
+April 2026 to present
 
+- Support about 30 students in Spreadsheet Analysis and Intro to Programming
+- Grade projects and write feedback that explains each deduction
 
-## Awards
+## Projects
 
-`2012`
-President, *Royal Society*, London, UK
+**Recipe Management App** | Flutter, Dart, Supabase, Firebase
 
-Associate, *French Academy of Science*, Paris, France
+- Built and deployed an app with user accounts, a smart shopping list, pantry management, and a meal planner calendar
 
+**Word Search Book Generator** | Python
 
+- Wrote a Python package and command-line tool that generates print-ready puzzle books, answer keys, and covers
+- Published four books made with it on Amazon
 
-## Publications
-
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
-
-
-## Occupation
-
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
-
-
-<!-- ### Footer
-
-Last updated: May 2013 -->
+More detail is on the [projects page](projects.qmd).
